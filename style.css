@@ -1,0 +1,37 @@
+.container{
+    border: 3px solid rgb(82, 187, 248);
+    display: flex;
+   
+    width: 700px;
+    height: 250px;   
+}
+.ma-photo{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;   
+}
+
+.description{
+    border-left: 3px  rgb(82, 187, 248);
+    padding-left: 20px;   
+}
+
+.gauche{
+    background-color: rgb(18, 18, 78);
+}
+
+.droite{
+    background-color: beige;
+    width: 80%;
+}
+
+ .droite h1{
+    color:  rgb(82, 187, 248) ;
+}
+
+.droite h4{
+    display: none;
+}
